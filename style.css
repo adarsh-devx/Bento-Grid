@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+
+      height: 100%;
+    width: 100%;
+    padding: 60px;
+    display: grid;
+    cursor: pointer;
+ grid-template-columns: 320px 240px 240px 240px;
+    grid-template-rows: 50% 35%;
+   grid-template-areas: "aside section section section"
+                        "aside chotu1 chotu2 chotu3";
+
+}
+
+main img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    
+}
+main img:hover{
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+}
+
+main aside{
+    border: 2px solid black;
+    grid-area: aside;
+}
+main section{
+    border: 2px solid black;
+    grid-area: section;
+}
+main .chotu1{
+    border: 2px solid black;
+    grid-area: chotu1;
+}
+main .chotu2{
+    border: 2px solid black;
+    grid-area: chotu2;
+}
+main .chotu3{
+    border: 2px solid black;
+    grid-area: chotu3;
+}
